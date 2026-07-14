@@ -1,0 +1,13 @@
+# Never commit secrets or machine-local state.
+secrets/
+*.key
+*.pem
+id_*
+!id_*.pub
+**/keyrings/
+**/Cache/
+**/cache/
+**/logs/
+**/workspaceStorage/
+**/globalStorage/
+

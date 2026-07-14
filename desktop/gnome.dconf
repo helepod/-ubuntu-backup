@@ -1,0 +1,234 @@
+[Ptyxis]
+default-profile-uuid='e24a285576df5dae886e6f4a6a38e63d'
+profile-uuids=['e24a285576df5dae886e6f4a6a38e63d']
+window-size=(uint32 114, uint32 52)
+
+[TextEditor]
+last-save-directory='file:///home/ivan/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8'
+style-variant='dark'
+
+[calculator]
+base=10
+button-mode='basic'
+source-units=['degree']
+target-units=['AUD', 'radian']
+unit-category='angle'
+window-maximized=false
+window-size=(360, 616)
+
+[calendar]
+active-view='month'
+window-maximized=true
+window-size=(768, 600)
+
+[control-center]
+last-panel='keyboard'
+window-state=(980, 640, false)
+
+[deja-dup]
+backend='google'
+periodic-timestamp='2026-06-22T09:08:29.546874+03'
+prompt-check='2026-06-22T09:10:29.979509+03'
+
+[desktop/app-folders]
+folder-children=['System', 'Utilities', 'YaST', 'Pardus']
+
+[desktop/app-folders/folders/Pardus]
+categories=['X-Pardus-Apps']
+name='X-Pardus-Apps.directory'
+translate=true
+
+[desktop/app-folders/folders/System]
+apps=['nm-connection-editor.desktop', 'org.gnome.DejaDup.desktop', 'org.gnome.baobab.desktop', 'org.gnome.DiskUtility.desktop', 'im-config.desktop', 'org.gnome.Logs.desktop', 'org.gnome.Sysprof.desktop']
+name='X-GNOME-Shell-System.directory'
+translate=true
+
+[desktop/app-folders/folders/Utilities]
+apps=['org.gnome.Papers.desktop', 'org.gnome.FileRoller.desktop', 'org.gnome.font-viewer.desktop', 'org.gnome.Loupe.desktop', 'org.gnome.seahorse.Application.desktop']
+name='X-GNOME-Shell-Utilities.directory'
+translate=true
+
+[desktop/app-folders/folders/YaST]
+categories=['X-SuSE-YaST']
+name='suse-yast.directory'
+translate=true
+
+[desktop/input-sources]
+current=uint32 0
+mru-sources=[('xkb', 'ru+ruchey_ru'), ('xkb', 'us'), ('xkb', 'ua')]
+sources=[('xkb', 'us'), ('xkb', 'ru+ruchey_ru'), ('xkb', 'ua')]
+xkb-options=['grp_led:scroll']
+
+[desktop/interface]
+color-scheme='default'
+icon-theme='Yaru'
+
+[desktop/notifications]
+application-children=['firefox-firefox', 'org-gnome-ptyxis', 'teams-for-linux-teams-for-linux', 'snapd-desktop-integration-snapd-desktop-integration', 'org-gnome-rhythmbox3', 'update-manager', 'org-gnome-settings', 'libreoffice-calc']
+
+[desktop/notifications/application/firefox-firefox]
+application-id='firefox_firefox.desktop'
+
+[desktop/notifications/application/libreoffice-calc]
+application-id='libreoffice-calc.desktop'
+
+[desktop/notifications/application/org-gnome-ptyxis]
+application-id='org.gnome.Ptyxis.desktop'
+
+[desktop/notifications/application/org-gnome-rhythmbox3]
+application-id='org.gnome.Rhythmbox3.desktop'
+
+[desktop/notifications/application/org-gnome-settings]
+application-id='org.gnome.Settings.desktop'
+
+[desktop/notifications/application/snapd-desktop-integration-snapd-desktop-integration]
+application-id='snapd-desktop-integration_snapd-desktop-integration.desktop'
+
+[desktop/notifications/application/teams-for-linux-teams-for-linux]
+application-id='teams-for-linux_teams-for-linux.desktop'
+
+[desktop/notifications/application/update-manager]
+application-id='update-manager.desktop'
+
+[desktop/peripherals/keyboard]
+numlock-state=true
+
+[desktop/privacy]
+report-technical-problems=false
+
+[evolution-data-server]
+migrated=true
+
+[file-roller/dialogs/extract]
+height=800
+recreate-folders=true
+skip-newer=false
+width=1000
+
+[file-roller/file-selector]
+show-hidden=false
+sidebar-size=300
+sort-method='name'
+sort-type='ascending'
+window-size=(-1, -1)
+
+[file-roller/listing]
+list-mode='as-folder'
+name-column-width=67
+show-path=false
+sort-method='name'
+sort-type='ascending'
+
+[file-roller/ui]
+sidebar-width=200
+window-height=480
+window-width=600
+
+[meld/window-state]
+height=301
+width=594
+
+[mutter]
+edge-tiling=false
+
+[mutter/keybindings]
+toggle-tiled-left=@as []
+toggle-tiled-right=@as []
+
+[nautilus/preferences]
+default-folder-viewer='list-view'
+migrated-gtk-settings=true
+
+[nautilus/window-state]
+initial-size=(890, 550)
+initial-size-file-chooser=(890, 550)
+maximized=true
+
+[portal/filechooser/code_code]
+last-folder-path='/home/ivan/Документи/примеры для конфигов'
+
+[portal/filechooser/firefox-developer]
+last-folder-path='/home/ivan/python/telnet_beholder/webextension'
+
+[portal/filechooser/firefox_firefox]
+last-folder-path='/home/ivan/python/telnet_beholder/webextension'
+
+[portal/filechooser/org.gnome.Nautilus]
+last-folder-path='/home/ivan/Obsidian_libname'
+
+[portal/filechooser/org.gnome.TextEditor]
+last-folder-path='/home/ivan/Документи'
+
+[portal/filechooser/teams-for-linux_teams-for-linux]
+last-folder-path='/home/ivan/Документи'
+
+[rhythmbox]
+position=(26, 23)
+
+[rhythmbox/plugins]
+active-plugins=['power-manager', 'daap', 'mpris', 'notification', 'ipod', 'rb', 'alternative-toolbar', 'audioscrobbler', 'generic-player', 'audiocd', 'mtpdevice', 'iradio', 'android', 'dbus-media-server', 'artsearch']
+seen-plugins=['daap', 'notification', 'grilo', 'ipod', 'rb', 'alternative-toolbar', 'webremote', 'lyrics', 'replaygain', 'pythonconsole', 'audioscrobbler', 'fmradio', 'mtpdevice', 'dbus-media-server', 'rblirc', 'artsearch', 'magnatune', 'im-status', 'listenbrainz']
+
+[rhythmbox/plugins/alternative_toolbar]
+show-source-toolbar=false
+
+[rhythmbox/plugins/audioscrobbler/Last.fm]
+scrobbling-enabled=true
+
+[rhythmbox/plugins/audioscrobbler/Libre.fm]
+scrobbling-enabled=true
+
+[rhythmbox/plugins/iradio]
+initial-stations-loaded=true
+
+[rhythmbox/rhythmdb]
+locations=['file:///home/ivan/%D0%9C%D1%83%D0%B7%D0%B8%D0%BA%D0%B0']
+
+[settings-daemon/plugins/color]
+night-light-enabled=false
+night-light-schedule-automatic=false
+night-light-schedule-from=6.0
+night-light-temperature=uint32 3700
+
+[settings-daemon/plugins/media-keys]
+custom-keybindings=@as []
+
+[settings-daemon/plugins/media-keys/custom-keybindings/input-source-1]
+binding='<Control>1'
+command="/bin/sh -c 'date +%s:ctrl1 >> /tmp/layout-hotkeys.log; ibus engine xkb:us::eng'"
+name='English layout'
+
+[settings-daemon/plugins/media-keys/custom-keybindings/input-source-2]
+binding='<Control>2'
+command="/bin/sh -c 'date +%s:ctrl2 >> /tmp/layout-hotkeys.log; ibus engine xkb:ru:ruchey_ru:rus'"
+name='Russian layout'
+
+[settings-daemon/plugins/media-keys/custom-keybindings/input-source-3]
+binding='<Control>3'
+command="/bin/sh -c 'date +%s:ctrl3 >> /tmp/layout-hotkeys.log; ibus engine xkb:ua::ukr'"
+name='Ukrainian layout'
+
+[shell]
+app-picker-layout=[{'simple-scan.desktop': <{'position': <0>}>, 'org.gnome.Calendar.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'update-manager.desktop': <{'position': <3>}>, 'org.gnome.Settings.desktop': <{'position': <4>}>, 'firmware-updater_firmware-updater.desktop': <{'position': <5>}>, 'org.gnome.Showtime.desktop': <{'position': <6>}>, 'gnome-language-selector.desktop': <{'position': <7>}>, 'org.gnome.Snapshot.desktop': <{'position': <8>}>, 'org.gnome.Characters.desktop': <{'position': <9>}>, 'net.nokyan.Resources.desktop': <{'position': <10>}>, 'Utilities': <{'position': <11>}>, 'System': <{'position': <12>}>, 'usb-creator-gtk.desktop': <{'position': <13>}>, 'desktop-security-center_desktop-security-center.desktop': <{'position': <14>}>, 'libreoffice-startcenter.desktop': <{'position': <15>}>, 'libreoffice-calc.desktop': <{'position': <16>}>, 'libreoffice-draw.desktop': <{'position': <17>}>, 'libreoffice-impress.desktop': <{'position': <18>}>, 'libreoffice-math.desktop': <{'position': <19>}>, 'org.remmina.Remmina.desktop': <{'position': <20>}>, 'org.gnome.Shotwell.desktop': <{'position': <21>}>, 'transmission-gtk.desktop': <{'position': <22>}>, 'minicom.desktop': <{'position': <23>}>, 'code_code.desktop': <{'position': <24>}>, 'thunderbird_thunderbird.desktop': <{'position': <25>}>, 'mpv.desktop': <{'position': <26>}>, 'firefox_firefox.desktop': <{'position': <27>}>, 'org.gnome.Meld.desktop': <{'position': <28>}>, 'org.gnome.Yelp.desktop': <{'position': <29>}>, 'snap-store_snap-store.desktop': <{'position': <30>}>, 'libreoffice-writer.desktop': <{'position': <31>}>, 'org.gnome.Rhythmbox3.desktop': <{'position': <32>}>}]
+disabled-extensions=@as []
+enabled-extensions=['ding@rastersoft.com', 'ubuntu-dock@ubuntu.com', 'tiling-assistant@ubuntu.com', 'direct-input-source@local']
+favorite-apps=['firefox-developer.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Ptyxis.desktop', 'org.gnome.Calculator.desktop', 'org.gnome.TextEditor.desktop', 'obsidian.desktop', 'teams-for-linux_teams-for-linux.desktop']
+last-selected-power-profile='performance'
+welcome-dialog-last-shown-version='50.1'
+
+[shell/extensions/dash-to-dock]
+dash-max-icon-size=40
+
+[shell/extensions/ding]
+check-x11wayland=true
+
+[shell/extensions/tiling-assistant]
+focus-hint-color='rgb(203,67,20)'
+last-version-installed=54
+overridden-settings={'org.gnome.mutter.edge-tiling': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-left': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-right': <@mb nothing>}
+
+[shell/world-clocks]
+locations=@av []
+
+[system/location]
+enabled=false
